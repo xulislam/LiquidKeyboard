@@ -1,3 +1,4 @@
+
 name: Build Debug APK
 
 on:
@@ -22,11 +23,14 @@ jobs:
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
 
+      - name: Setup Gradle and Cache
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: '8.2'
+          cache-provider: basic
+
       - name: Build Debug APK
-        run: |
-          curl -sL https://services.gradle.org/distributions/gradle-8.2-bin.zip -o gradle.zip
-          unzip -q gradle.zip
-          ./gradle-8.2/bin/gradle assembleDebug --no-daemon
+        run: gradle assembleDebug --no-daemon
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
