@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Keyboard</string>
+    <string name="ime_name">Liquid Keyboard</string>
+    <string name="settings_title">Liquid Keyboard Settings</string>
+    <string name="subtype_en_us">English (US)</string>
+    <string name="enable_keyboard">Enable Liquid Keyboard</string>
+    <string name="select_keyboard">Select as current keyboard</string>
+    <string name="theme_title">Keyboard Theme</string>
+    <string name="theme_liquid_glass">Liquid Glass</string>
+    <string name="theme_wooden">Wooden Mechanical</string>
+    <string name="theme_dark_oled">Dark OLED</string>
+    <string name="theme_light_clean">Light Clean</string>
+    <string name="theme_cyber">Cyber Neon</string>
+    <string name="preview_title">Theme Preview</string>
+    <string name="apply_theme">Apply Theme</string>
+    <string name="howto_title">How to enable</string>
+    <string name="howto_text">1. Tap \"Enable Liquid Keyboard\"\n2. Toggle it ON in the system settings\n3. Tap \"Select as current keyboard\" and choose Liquid Keyboard\n4. Pick a theme below and start typing!</string>
+</resources>

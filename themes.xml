@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LiquidKeyboard" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#1B2A41</item>
+        <item name="colorPrimaryVariant">#0F1A28</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#3D5A4C</item>
+        <item name="android:statusBarColor">#1B2A41</item>
+        <item name="android:navigationBarColor">#1B2A41</item>
+        <item name="android:windowBackground">#F4F0E8</item>
+    </style>
+</resources>

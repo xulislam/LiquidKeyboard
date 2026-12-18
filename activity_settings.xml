@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F0E8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1B2A41"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Customizable keyboard with Liquid Glass &amp; more"
+            android:textSize="14sp"
+            android:textColor="#5A6A7A"
+            android:layout_marginBottom="20dp" />
+
+        <!-- How to enable -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/howto_title"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#1B2A41"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/howto_text"
+                    android:textSize="14sp"
+                    android:textColor="#444444"
+                    android:lineSpacingExtra="4dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_enable"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/enable_keyboard"
+                    android:layout_marginTop="12dp"
+                    app:cornerRadius="12dp"
+                    android:backgroundTint="#1B2A41" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_select"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/select_keyboard"
+                    android:layout_marginTop="8dp"
+                    app:cornerRadius="12dp"
+                    app:strokeColor="#1B2A41"
+                    android:textColor="#1B2A41" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Theme Preview -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/preview_title"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#1B2A41"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:id="@+id/preview_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E8E4DC"
+            android:padding="4dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Theme selection -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/theme_title"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#1B2A41"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:id="@+id/theme_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_apply"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/apply_theme"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp"
+            app:cornerRadius="12dp"
+            android:backgroundTint="#3D5A4C" />
+
+    </LinearLayout>
+</ScrollView>
